@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mannir Agro-Allied Ventures | Agriculture & Export</title>
+
+  <meta name="description" content="Mannir Agro-Allied Ventures is a Nigerian agribusiness focused on agriculture, agro-allied services, agricultural commodities, livestock, agro-processing and international trade.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #17351f;
+      background: #ffffff;
+    }
+
+    header {
+      background: #0b4d2b;
+      color: white;
+      padding: 15px 6%;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,.15);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #f3c64d;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav a:hover {
+      color: #f3c64d;
+    }
+
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      padding: 70px 6%;
+      color: white;
+      background:
+        linear-gradient(rgba(5,50,25,.78), rgba(5,50,25,.78)),
+        url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1800&q=80")
+        center/cover;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px, 7vw, 70px);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 21px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 25px;
+      margin: 6px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      background: #f3c64d;
+      color: #17351f;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      opacity: .9;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    section {
+      padding: 75px 6%;
+    }
+
+    .container {
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .section-title h2 {
+      font-size: 38px;
+      color: #0b4d2b;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      max-width: 700px;
+      margin: auto;
+      color: #666;
+    }
+
+    .about {
+      background: #f5f8f4;
+    }
+
+    .about-text {
+      max-width: 850px;
+      margin: auto;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 5px 25px rgba(0,0,0,.08);
+      border-top: 4px solid #0b4d2b;
+      transition: .3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      color: #0b4d2b;
+      margin-bottom: 12px;
+    }
+
+    .icon {
+      font-size: 40px;
+      margin-bottom: 15px;
+    }
+
+    .products {
+      background: #f5f8f4;
+    }
+
+    .product-card {
+      text-align: center;
+    }
+
+    .product-card h3 {
+      margin-top: 10px;
+    }
+
+    .export {
+      background: #0b4d2b;
+      color: white;
+      text-align: center;
+    }
+
+    .export h2 {
+      color: #f3c64d;
+      font-size: 38px;
+      margin-bottom: 20px;
+    }
+
+    .export p {
+      max-width: 800px;
+      margin: auto auto 30px;
+      font-size: 18px;
+    }
+
+    .process {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 35px;
+    }
+
+    .step {
+      padding: 20px;
+      border: 1px solid rgba(255,255,255,.3);
+      border-radius: 10px;
+    }
+
+    .contact {
+      background: #f5f8f4;
+    }
+
+    .contact-box {
+      max-width: 800px;
+      margin: auto;
+      background: white;
+      padding: 35px;
+      border-radius: 15px;
+      box-shadow: 0 5px 25px rgba(0,0,0,.08);
+      text-align: center;
+    }
+
+    .contact-box p {
+      margin: 12px 0;
+      font-size: 18px;
+    }
+
+    .contact-box a {
+      color: #0b4d2b;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    footer {
+      background: #062b18;
+      color: white;
+      text-align: center;
+      padding: 35px 6%;
+    }
+
+    footer .brand {
+      color: #f3c64d;
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: #25D366;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 28px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.25);
+      z-index: 2000;
+    }
+
+    @media(max-width: 800px) {
+      nav ul {
+        display: none;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .process {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .hero {
+        min-height: 75vh;
+      }
+
+      .hero p {
+        font-size: 17px;
+      }
+    }
+
+    @media(max-width: 500px) {
+      .process {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 5%;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">MANNIR AGRO-ALLIED</div>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#export">Export</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Growing Agriculture. Creating Value. Connecting Markets.</h1>
+
+    <p>
+      Mannir Agro-Allied Ventures is a Nigerian agribusiness focused on
+      agriculture, agro-allied services, agricultural commodities,
+      livestock, agro-processing and international trade.
+    </p>
+
+    <a class="btn" href="#services">Explore Our Services</a>
+    <a class="btn btn-outline" href="#contact">Contact Us</a>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>About Us</h2>
+      <p>Building value across the agricultural value chain.</p>
+    </div>
+
+    <div class="about-text">
+      <p>
+        <strong>Mannir Agro-Allied Ventures</strong> is a Nigerian
+        agribusiness committed to creating value across agriculture,
+        agricultural commodities, livestock, agro-processing and trade.
+      </p>
+
+      <br>
+
+      <p>
+        Our goal is to connect quality agricultural production with
+        customers and markets while supporting sustainable economic
+        development and creating opportunities across the agricultural
+        value chain.
+      </p>
+
+      <br>
+
+      <p>
+        <strong>Founder / Managing Director:</strong>
+        Mannir Suleiman Ibrahim
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Professional agricultural and agro-allied solutions.</p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">🌱</div>
+        <h3>Agriculture & Crop Production</h3>
+        <p>
+          Agricultural production, crop farming, produce sourcing and
+          agricultural partnerships.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🚜</div>
+        <h3>Agricultural Inputs</h3>
+        <p>
+          Agricultural supplies, farming inputs, seeds, fertilizers,
+          tools and related products.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🐄</div>
+        <h3>Livestock</h3>
+        <p>
+          Livestock production, animal husbandry, sourcing and trading.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🏭</div>
+        <h3>Agro-Processing</h3>
+        <p>
+          Cleaning, processing, packaging and value addition for
+          agricultural commodities.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🌾</div>
+        <h3>Commodity Trading</h3>
+        <p>
+          Agricultural commodity sourcing, aggregation, distribution
+          and supply.
+        </p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🌍</div>
+        <h3>Export & International Trade</h3>
+        <p>
+          Connecting Nigerian agricultural commodities with buyers and
+          markets beyond Nigeria.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Selected Agricultural Products</h2>
+      <p>
+        Products we source and trade, subject to availability and
+        applicable quality requirements.
+      </p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card product-card">
+        <div class="icon">🌿</div>
+        <h3>Ginger</h3>
+        <p>Agricultural commodity sourced from Nigerian producers.</p>
+      </div>
+
+      <div class="card product-card">
+        <div class="icon">🌾</div>
+        <h3>Sesame Seeds</h3>
+        <p>Quality agricultural commodity for local and international markets.</p>
+      </div>
+
+      <div class="card product-card">
+        <div class="icon">🫘</div>
+        <h3>Soybeans</h3>
+        <p>Selected soybean commodities sourced for trade and supply.</p>
+      </div>
+
+      <div class="card product-card">
+        <div class="icon">🌽</div>
+        <h3>Maize</h3>
+        <p>Maize and other grains sourced according to customer requirements.</p>
+      </div>
+
+      <div class="card product-card">
+        <div class="icon">🥜</div>
+        <h3>Groundnuts</h3>
+        <p>Agricultural commodity for trade and supply.</p>
+      </div>
+
+      <div class="card product-card">
+        <div class="icon">🌺</div>
+        <h3>Hibiscus</h3>
+        <p>Selected Nigerian agricultural commodity for potential export markets.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="export" id="export">
+  <div class="container">
+
+    <h2>Export & International Trade</h2>
+
+    <p>
+      We aim to connect quality Nigerian agricultural commodities with
+      buyers and markets internationally while maintaining professional
+      sourcing, preparation, documentation and logistics processes.
+    </p>
+
+    <a class="btn" href="#contact">Request an Export Enquiry</a>
+
+    <div class="process">
+
+      <div class="step">
+        <strong>1. Sourcing</strong>
+        <p>Identify suitable agricultural commodities.</p>
+      </div>
+
+      <div class="step">
+        <strong>2. Quality</strong>
+        <p>Coordinate product quality and preparation.</p>
+      </div>
+
+      <div class="step">
+        <strong>3. Packaging</strong>
+        <p>Prepare commodities according to requirements.</p>
+      </div>
+
+      <div class="step">
+        <strong>4. Delivery</strong>
+        <p>Coordinate documentation and logistics.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Contact Mannir Agro-Allied Ventures</h2>
+      <p>Let's build agricultural value together.</p>
+    </div>
+
+    <div class="contact-box">
+
+      <p>
+        <strong>Founder / Managing Director:</strong><br>
+        Mannir Suleiman Ibrahim
+      </p>
+
+      <p>
+        <strong>Phone / WhatsApp:</strong><br>
+        <a href="tel:+2349061987534">09061987534</a>
+      </p>
+
+      <p>
+        <strong>Email:</strong><br>
+        <a href="mailto:imannir406@gmail.com">
+          imannir406@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <strong>Location:</strong><br>
+        Nigeria
+      </p>
+
+      <br>
+
+      <a class="btn" href="mailto:imannir406@gmail.com">
+        Send Us an Email
+      </a>
+
+      <a class="btn" href="https://wa.me/2349061987534">
+        WhatsApp Us
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="brand">Mannir Agro-Allied Ventures</div>
+
+  <p>Growing Agriculture. Creating Value. Connecting Markets.</p>
+
+  <br>
+
+  <p>
+    © 2026 Mannir Agro-Allied Ventures. All Rights Reserved.
+  </p>
+</footer>
+
+<a
+  class="whatsapp"
+  href="https://wa.me/2349061987534"
+  aria-label="Contact Mannir Agro-Allied Ventures on WhatsApp">
+  ☎
+</a>
+
+</body>
+  </html>
